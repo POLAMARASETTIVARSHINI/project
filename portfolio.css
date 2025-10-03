@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial;
+}
+header{
+    background-color: lightblue;
+    padding:10px;
+    text-align: center;
+}
+header h1{
+    color:blue;
+    margin:0;
+}
+.navbar{
+    background-color: blueviolet;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+.navbar ul li{
+    padding :15px;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color:rgb(238,228,228);
+    font-size: 1.5rem;
+}
+/* about */
+.h1-primary{
+     font-size: 3rem;
+     display: flex;
+     justify-content: center;
+    
+}
+.about{
+    display:flex;
+    justify-content: center;
+    background-color: rgb(238,228,228);
+}
+.box1{
+    width:30%;
+    display: flex;
+    justify-content: center;
+    padding:5%;
+}
+ .box1 img {
+    width: 190px;
+    border-radius: 20px;
+}
+.box2{
+    width:70%;
+    display: flex;
+    justify-content: center;
+    padding:5%;
+}
+.box2 p{
+    font-size: 1.5rem;
+}
+/*Education*/
+.box{
+    background-color:rgb(238,228,228);
+    padding:2%;
+    margin:2%;
+    display: flex;
+    border-radius: 5px;
+}
+.description{
+    padding: 20px;
+}
+/*Projects*/
+.project{
+   display: flex;
+   justify-content: space-around;
+}
+.proj{
+    background-color:rgb(238,228,228);
+    padding:2%;
+    margin:2%;
+    width:50%;
+    line-height: 1.5;
+    border-radius: 5px;
+}
+
+
+
